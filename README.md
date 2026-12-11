@@ -1,6 +1,6 @@
 # brcmfmac-iommu-fix
 
-> `tnorman42` (Tim Norman) is a 50-something-year-old curmudgeon of a software engineer (founder, ex-Google, blah blah blah) who is enjoying pushing his AI agents to their limits. This repo is co-developed with Google Antigravity (Gemini) and reviewed by Tim.
+> Maintained by Tim Norman ([`@tnorman42`](https://github.com/tnorman42)). Co-developed with Google Antigravity (Gemini 4 Neon) and reviewed by Tim.
 
 Least-privilege fix for Broadcom PCIe Wi-Fi (`brcmfmac`) firmware crashes caused by Intel VT-d IOMMU (`DMA-FQ`) faults on Linux — **without** globally disabling VT-d (`intel_iommu=off` or `iommu=pt`).
 
